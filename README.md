@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/xingji.svg" width="88" height="88" alt="行迹 Logo">
+
 # 行迹
 
 **山水一程，岁月一笺**
@@ -10,7 +12,14 @@
 
 </div>
 
----
+![足迹地图 · 山林青主题下的全国足迹与旅行统计](images/map.png)
+
+<p align="center">
+  <a href="images/province.png"><img src="images/province.png" width="49%" alt="安徽城市地图与分站旅行手记"></a>
+  <a href="images/stamps.png"><img src="images/stamps.png" width="49%" alt="山河印记 · 省份印章收藏"></a>
+</p>
+
+<p align="center"><sub>截图中的账号和行程均为虚构示例，点击图片可查看大图。</sub></p>
 
 - **足迹地图**　从中国省市到世界各地，标记到访与久居之地。
 - **旅行手记**　把多站行程、照片和感想串成时间轴，随时回看路线。
